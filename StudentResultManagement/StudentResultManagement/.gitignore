@@ -1,0 +1,25 @@
+# Compiled class files
+*.class
+out/
+bin/
+
+# Data file (saved at runtime, no need to track it)
+data/students.dat
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
